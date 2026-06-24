@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Pooja Pa</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="index.html"
+        >
+          <div class="logo-circle"><i class="fa-solid fa-om"></i></div>
+          <span>Pooja Pa</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          id="navbarToggle"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon">
+            <i class="fa-solid fa-bars-staggered"></i>
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto gap-lg-3">
+            <li class="nav-item dropdown custom-dropdown">
+              <div class="nav-dropdown-wrapper">
+                <a class="nav-link" href="index.html">Home</a>
+                <button
+                  type="button"
+                  class="dropdown-arrow"
+                  aria-label="Open Home Menu"
+                >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+              </div>
+              <ul class="dropdown-menu custom-dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="index.html#hero">Home</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="index.html#services">Pooja</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="index.html#testimonials"
+                    >Rating</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="index.html#contact">Contact</a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown custom-dropdown">
+              <div class="nav-dropdown-wrapper">
+                <a class="nav-link" href="services.html">Services</a>
+                <button
+                  type="button"
+                  class="dropdown-arrow"
+                  aria-label="Open Services Menu"
+                >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+              </div>
+              <ul class="dropdown-menu custom-dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="services.html#pooja-details"
+                    >Pooja Details</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown custom-dropdown">
+              <div class="nav-dropdown-wrapper">
+                <a class="nav-link" href="packages.html">Packages</a>
+                <button
+                  type="button"
+                  class="dropdown-arrow"
+                  aria-label="Open Packages Menu"
+                >
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+              </div>
+              <ul class="dropdown-menu custom-dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="packages.html#all-packages"
+                    >All Packages</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="packages.html#private-consultation"
+                    >Private Consultation</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="packages.html#compare-packages"
+                    >Compare Package</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="packages.html#custom-package"
+                    >Custom Package</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <a href="contact.html#contact-form" class="btn btn-secondary-custom"
+            >Book Now</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="contact-hero">
+      <div class="container text-center">
+        <h1>Connect with Devotion</h1>
+        <p>
+          Whether you're planning a traditional ceremony or seeking spiritual
+          guidance, our team is here to assist you with every detail of your
+          journey.
+        </p>
+      </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Contact Info -->
+          <div class="col-lg-6">
+            <div class="row g-3 mb-4">
+              <div class="col-md-4">
+                <div class="contact-info-card reveal">
+                  <i class="fa-solid fa-phone"></i>
+                  <h4>Call Us</h4>
+                  <p>+91 81410 61002</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="contact-info-card reveal">
+                  <i class="fa-brands fa-rocketchat"></i>
+                  <h4>WhatsApp</h4>
+                  <p>+91 81410 61002</p>
+                </div>
+              </div>
+
+              <div class="col-md-4">
+                <div class="contact-info-card reveal">
+                  <i class="fa-regular fa-envelope"></i>
+                  <h4>Email</h4>
+                  <p>care@poojapa.com</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map Box -->
+            <div class="contact-map reveal">
+              <div class="map-overlay"></div>
+              <div class="map-content">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Our Spiritual Hub</h3>
+                <p>Ahmedabad, Gujarat, India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-6" id="contact-form">
+            <div class="contact-form-box reveal">
+              <h2>Send a Message</h2>
+
+              <form id="bookingForm">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name">Full Name</label>
+                    <input
+                      type="text"
+                      id="name"
+                      class="form-control"
+                      placeholder="Your Name"
+                      autocomplete="off"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email">Email Address</label>
+                    <input
+                      type="email"
+                      id="email"
+                      class="form-control"
+                      placeholder="email@example.com"
+                      autocomplete="off"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-12">
+                    <label for="subject">Subject</label>
+                    <select id="subject" class="form-control">
+                      <option>General Inquiry</option>
+                      <option>Booking Support</option>
+                      <option>Samagri Sourcing</option>
+                      <option>Astrology Consultation</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="message">Your Message</label>
+                    <textarea
+                      id="message"
+                      class="form-control"
+                      rows="5"
+                      placeholder="How can we assist you today?"
+                      required
+                    ></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary-custom w-100">
+                      Send on WhatsApp
+                      <i class="fa-brands fa-whatsapp"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guidance CTA -->
+    <section class="contact-guidance">
+      <div class="container text-center">
+        <h2>Need Personal Guidance?</h2>
+        <p>
+          Our experienced Pandits are available to help you choose the right
+          pooja and muhurat for your special occasion.
+        </p>
+        <a href="contact.html#contact-form" class="btn btn-secondary-custom"
+          >Talk to an Expert</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <div class="logo-circle"><i class="fa-solid fa-om"></i></div>
+              <h3>Pooja Pa</h3>
+            </div>
+            <p>
+              Devotional Luxury at your doorstep. We preserve ancient traditions
+              with modern professionalism.
+            </p>
+          </div>
+
+          <div class="col-md-2">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="packages.html">Packages</a>
+            <a href="contact.html">Contact</a>
+          </div>
+
+          <div class="col-md-3">
+            <h4>Contact</h4>
+            <a href="tel:+918141061002">+91 81410 61002</a>
+            <a
+              href="https://wa.me/918141061002?text=Hello%20Pooja%20Pa%2C%20I%20want%20to%20book%20a%20pooja."
+              target="_blank"
+              >WhatsApp Us</a
+            >
+            <a href="mailto:care@poojapa.com">care@poojapa.com</a>
+          </div>
+
+          <div class="col-md-3">
+            <h4>Subscribe</h4>
+            <p>Receive auspicious dates and spiritual tips.</p>
+            <form class="input-group">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Email Address"
+                autocomplete="off"
+                required
+              />
+              <button class="btn btn-primary-custom">Send</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          &copy; 2026 Pooja Pa. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Nav -->
+    <div class="mobile-bottom-nav">
+      <button onclick="location.href = 'index.html'">
+        <i class="fa-solid fa-house"></i>
+        <small>Home</small>
+      </button>
+
+      <button onclick="location.href = 'services.html'">
+        <i class="fa-solid fa-spa"></i>
+        <small>Services</small>
+      </button>
+
+      <button
+        onclick="
+          window.open(
+            'https://wa.me/918141061002?text=Hello%20Pooja%20Pa%2C%20I%20want%20to%20book%20a%20pooja.',
+            '_blank',
+          )
+        "
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+        <small>WhatsApp</small>
+      </button>
+
+      <button onclick="window.location.href = 'tel:+918141061002'">
+        <i class="fa-solid fa-phone"></i>
+        <small>Call</small>
+      </button>
+
+      <button
+        class="active"
+        onclick="location.href = 'contact.html#contact-form'"
+      >
+        <i class="fa-solid fa-calendar-check"></i>
+        <small>Book</small>
+      </button>
+    </div>
+
+    <a
+      href="https://wa.me/918141061002?text=Hello%20Pooja%20Pa%2C%20I%20want%20to%20book%20a%20pooja."
+      class="whatsapp-float"
+      target="_blank"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div class="cursor-glow"></div>
+
+    <script src="js/home.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>
